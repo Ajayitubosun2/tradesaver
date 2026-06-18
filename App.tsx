@@ -1,4 +1,5 @@
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 type Market = "Forex" | "Crypto";
 type Direction = "Long" | "Short";
@@ -753,6 +754,7 @@ export default function App() {
           <p className="text-xs text-slate-400">Application created by Tubosun Olaoluwa Ajayi (TOA)</p>
         </div>
       </footer>
+      <Analytics />
     </div>
   );
 }
